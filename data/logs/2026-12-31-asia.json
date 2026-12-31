@@ -1,7 +1,7 @@
 {
   "session": "asia",
   "date": "2026-12-31",
-  "finished_at": "2026-12-31T10:44:52+00:00",
+  "finished_at": "2026-12-31T18:00:47+00:00",
   "entries": [
     {
       "market": "cn",
@@ -87,49 +87,40 @@
       "market": "hk",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "4bdc004542fa",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-31",
       "seconds": 0.0
     },
     {
       "market": "jp",
       "strategy": "global_value",
       "track": "rules",
-      "status": "skipped_holiday",
-      "error": "market closed (quotes 2026-12-30, benchmark 2026-12-30 < 2026-12-31)",
-      "seconds": 0.0
+      "status": "failed",
+      "error": "All snapshot sources failed for market jp: yahoo_screener: yahoo_screener returned no data for market jp: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:",
+      "seconds": 1.7
     },
     {
       "market": "kr",
       "strategy": "global_value",
       "track": "rules",
-      "status": "skipped_holiday",
-      "error": "market closed (quotes 2026-12-30, benchmark 2026-12-30 < 2026-12-31)",
-      "seconds": 0.0
+      "status": "failed",
+      "error": "All snapshot sources failed for market kr: yahoo_screener: yahoo_screener returned no data for market kr: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:",
+      "seconds": 1.1
     },
     {
       "market": "tw",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "3f41a8811fe2",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-31",
       "seconds": 0.0
     },
     {
       "market": "in",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "d3c6a2203359",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-31",
       "seconds": 0.0
     }
   ],
